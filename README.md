@@ -1,4 +1,4 @@
-# Hi, I'm Leticia 👋 | Olá, eu sou Leticia Mitiko 👋
+# Hi, I'm Leticia 👋 | Olá, eu sou Leticia 👋
 
 ## English
 
